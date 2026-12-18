@@ -9,6 +9,8 @@
 
 > **Pravi** is a sovereign, tamper-evident public fixed-asset management and statutory condition governance system engineered for Indian municipal corporations, urban development authorities, and state public works departments (modeled on the Government of Gujarat administrative hierarchy).
 
+[How I adapted my hackathon starter to track an asset’s history](https://www.hrushi.tech/projects/praviai/)
+
 Unlike commercial enterprise SaaS asset trackers that rely on subjective health scores and unenforced honor systems, **Pravi** enforces constitutional and statutory segregation of duties: **no officer can verify, inspect, approve maintenance on, or decommission an asset or transaction they personally created or manage.**
 
 - **Live Production URL**: [https://praviai.vercel.app](https://praviai.vercel.app)
